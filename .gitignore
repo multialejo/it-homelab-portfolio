@@ -1,0 +1,13 @@
+# Build output
+site/
+.venv/
+__pycache__/
+
+# Private source notes (not part of the public portfolio)
+PROJECTS.pdf
+
+# Never commit lab secrets or raw captures with personal data
+*.pcapng.raw
+secrets/
+*.key
+.env
