@@ -4,7 +4,7 @@ Hands-on help-desk and IT support projects, built and broken on purpose in a
 zero-cost virtual homelab. Every project is written up like a real support
 ticket: **Symptom → Diagnosis → Root cause → Resolution → What I learned.**
 
-🌐 **Portfolio site:** https://YOUR-GITHUB-USER.github.io/it-homelab-portfolio/
+🌐 **Portfolio site:** https://multialejo.github.io/it-homelab-portfolio/
 🇪🇸 Cada proyecto incluye un resumen en español.
 
 ## The lab

@@ -1,8 +1,7 @@
 site_name: IT Support Homelab Portfolio
 site_description: Hands-on help-desk and IT support projects built in a virtual homelab
-# Change these two lines after creating the GitHub repo:
-site_url: https://YOUR-GITHUB-USER.github.io/it-homelab-portfolio/
-repo_url: https://github.com/YOUR-GITHUB-USER/it-homelab-portfolio
+site_url: https://multialejo.github.io/it-homelab-portfolio/
+repo_url: https://github.com/multialejo/it-homelab-portfolio
 
 theme:
   name: material
